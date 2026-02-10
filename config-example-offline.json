@@ -1,0 +1,15 @@
+{
+  "status": "offline",
+  "statusTitle": "Discord Server Unavailable",
+  "statusMessage": "Our Discord server is currently inaccessible. We have moved to Matrix/Element - see below for how to join us.",
+  "lastUpdated": "2024-02-10",
+  
+  "showServerInfo": true,
+  "serverInfo": "<p><strong>Join us on Matrix/Element:</strong></p><p><strong>Quick Start:</strong></p><ol><li>Go to <a href='https://app.element.io' target='_blank'>app.element.io</a> (or download the app)</li><li>Click 'Create Account' and choose matrix.org as your homeserver</li><li>Once logged in, click this invite link: [YOUR MATRIX SPACE INVITE LINK]</li></ol><p><strong>Our new home:</strong> [Space Name or ID here]</p>",
+  
+  "showContactInfo": true,
+  "contactInfo": "<p>Need help finding us or have questions?</p><ul class='contact-list'><li><strong>Primary Contact:</strong> your-email@example.com</li><li><strong>Owner Matrix ID:</strong> @yourname:matrix.org</li><li><strong>Alternate Owner:</strong> @othername:matrix.org</li></ul><p>Direct message any of the owners on Matrix for an invite if the link doesn't work.</p>",
+  
+  "showAdditionalInfo": true,
+  "additionalInfo": "<p><strong>New Member Verification:</strong></p><p>We still maintain our 23+ age requirement. When you join, please be patient while moderators verify new members. You may need to have a brief conversation with a moderator before gaining full access.</p><p><strong>First time using Matrix?</strong> Don't worry! It's similar to Discord. Check out <a href='https://matrix.org/docs/chat_basics/matrix-for-im/' target='_blank'>this guide</a> if you need help getting started.</p>"
+}

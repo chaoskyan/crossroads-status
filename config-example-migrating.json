@@ -1,0 +1,15 @@
+{
+  "status": "migrating",
+  "statusTitle": "Server Migration in Progress",
+  "statusMessage": "We are currently migrating to a new platform. Please see below for details on how to join us on Matrix/Element.",
+  "lastUpdated": "2024-02-10",
+  
+  "showServerInfo": true,
+  "serverInfo": "<p><strong>We've moved to Matrix/Element!</strong></p><p><strong>How to join:</strong></p><ol><li>Download Element: <a href='https://element.io/download' target='_blank'>element.io/download</a></li><li>Create an account (we recommend using matrix.org as your homeserver)</li><li>Join our Space using this link: [YOUR MATRIX SPACE INVITE LINK]</li></ol><p>Need help getting started? Check out our setup guide or contact us below.</p>",
+  
+  "showContactInfo": true,
+  "contactInfo": "<p>If you need help with the migration or have questions:</p><ul class='contact-list'><li><strong>Email:</strong> your-email@example.com</li><li><strong>Temporary Discord:</strong> username#0000 (for transition support only)</li></ul>",
+  
+  "showAdditionalInfo": true,
+  "additionalInfo": "<p><strong>Why are we moving?</strong></p><p>Discord's new ID verification requirements don't align with our community's privacy values. Matrix/Element offers us a more privacy-focused platform with end-to-end encryption and no ID requirements.</p><p><strong>What about our history?</strong></p><p>Unfortunately, we cannot migrate chat history, but we're excited to build new memories together on our new platform!</p>"
+}

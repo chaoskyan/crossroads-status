@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Status</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Community Status Page</h1>
+            <p class="subtitle">Stay connected with our community</p>
+        </header>
+
+        <main>
+            <div id="status-indicator" class="status-card">
+                <div class="status-dot"></div>
+                <h2 class="status-title">Loading...</h2>
+                <p class="status-message">Please wait while we load the current status.</p>
+            </div>
+
+            <div id="server-info" class="info-card" style="display: none;">
+                <h3>Server Information</h3>
+                <div class="info-content"></div>
+            </div>
+
+            <div id="contact-info" class="info-card" style="display: none;">
+                <h3>Contact Server Owners</h3>
+                <div class="contact-content"></div>
+            </div>
+
+            <div id="additional-info" class="info-card" style="display: none;">
+                <h3>Additional Information</h3>
+                <div class="additional-content"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Last updated: <span id="last-updated"></span></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

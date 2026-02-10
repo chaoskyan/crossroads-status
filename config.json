@@ -1,0 +1,15 @@
+{
+	"status": "active",
+	"statusTitle": "Server Active",
+	"statusMessage": "Our Discord server is currently running normally. Join us in our community!",
+	"lastUpdated": "2024-02-10",
+
+	"showServerInfo": true,
+	"serverInfo": "<p><strong>Discord Server:</strong> Our primary community hub</p><p>If you're having trouble accessing Discord, please check back here periodically for updates.</p>",
+
+	"showContactInfo": false,
+	"contactInfo": "<p>If you need to reach the server owners:</p><ul class='contact-list'><li><strong>Email:</strong> chaoskyan@gmail.com</li><li><strong>Backup Discord:</strong> .rites</li></ul>",
+
+	"showAdditionalInfo": false,
+	"additionalInfo": "<p>Additional information will appear here when available.</p>"
+}
